@@ -1,0 +1,2 @@
+# Schema Recommendation
+I would keep the database normalized by creating a separate regions table linked to listeners through region_id. This avoids repeating the same region information and makes updates easier. Although queries may need an extra join, it helps keep the data organized and consistent. Report A also showed me how useful indexes can be for improving query performance without duplicating data. Overall, I think normalization is the better choice for keeping the database efficient and manageable.
